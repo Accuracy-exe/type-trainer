@@ -6,7 +6,7 @@ This project is a **modern, interactive web-based Typing Speed Trainer** using *
 
 ---
 
-## Features
+## Features 🤖
 
 - **Slot Machine Style Interface**: Rolling sentence display with neon aesthetics
 - **Real-time Statistics**: WPM, Accuracy, and Time tracking
